@@ -14,10 +14,10 @@ export default function Navbar() {
     navigate("/");
   }
   function handleLibrary() {
-    if (user) {
-      navigate("/library"); // user logged in
+    if (!user) {
+      navigate("/Form"); // user logged in
     } else {
-      navigate("/Form"); // redirect to login
+      navigate("/"); // redirect to login
     }
   }
 
