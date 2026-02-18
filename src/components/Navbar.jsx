@@ -36,7 +36,7 @@ export default function Navbar() {
     setTimout(()=>{
        navigate("/form");
     },1000);
-    navigate("/");
+    // this is my work
   }
   
 
